@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	   Scanner sc=new Scanner(System.in); 
+	    int a=sc.nextInt();
+	   int digit= a%10;//last digit to calculate
+	   if(digit%3==0){//last digit nd div %3
+	       System.out.println("div 3");
+	   }
+	   else{
+	       System.out.println("not div 3");
+	   }
+	   }
+}

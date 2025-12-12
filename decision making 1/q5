@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	   Scanner sc=new Scanner(System.in); 
+	    int a=sc.nextInt();
+	  if(a>=100 && a<=888){
+	        System.out.println("3 digit");
+	    }
+	    else
+		System.out.println("not 3 digit");
+}
+}
